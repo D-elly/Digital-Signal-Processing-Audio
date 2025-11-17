@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 // Tornado módulo top para o projeto: expõe portas com os nomes usados em port_map.lpf
-module top #(
+module top #(  //antigo modulo comunication
     parameter int unsigned clock_max = 25_000_000
 )(
     input logic clk_25mhz,
